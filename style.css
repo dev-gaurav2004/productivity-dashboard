@@ -1,0 +1,646 @@
+@font-face {
+  font-family: A-light;
+  src: url(/assets/AeonikTRIAL-Light.otf);
+
+}
+
+@font-face {
+  font-family: A-bold;
+  src: url(/assets/AeonikTRIAL-Bold.otf);
+
+}
+
+@font-face {
+  font-family: A-regular;
+  src: url(/assets/AeonikTRIAL-Regular.otf);
+
+}
+
+:root {
+  --tri: #9DB2BF;
+  --pri: #526D82;
+  --sec: #27374D;
+  --Bcolor: black;
+  --Rcolor: red;
+  --Wcolor: rgb(241, 232, 232);
+  --forth: #B17F59;
+  --fifth:#A5B68D;
+  --sixth:#574964;
+
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+
+}
+
+html , body {
+  width: 100%;
+  height: 100%;
+
+}
+
+main {
+  width: 100%;
+  height: 100%;
+  background-color: var(--pri);
+
+}
+
+.Allcards header {
+  width: 100%;
+  margin: 20px;
+  height: 350px;
+  padding: 20px 30px;
+  border-radius: 10px;
+  background-color: var(--forth);
+  display: flex;
+  justify-content: space-between;
+  background-image: url(./assets/pesce-huang-ZOHGz6L0zR4-unsplash.jpg);
+  background-size: cover;
+  color: var(--Bcolor);
+
+}
+
+header .header1 h4 {
+  font-size: 40px;
+  font-family: A-regular;
+  font-weight: 400;
+
+}
+
+header .header1 h1 {
+  font-size: 55px;
+  font-family: A-bold;
+  font-weight: 800;
+  margin-bottom: 50px;
+  margin-top: 20px;
+
+}
+
+header .header2 .temp {
+  font-size: 60px;
+  font-family: A-bold;
+  font-weight: 800;
+
+}
+
+header .header2 .condition {
+  font-size: 50px;
+  font-family: A-regular;
+  font-weight: 600;
+  margin-bottom: 70px;
+
+}
+
+header .header2 h4 {
+  font-size: 25px;
+  font-family: A-light;
+  font-weight: 400;
+
+}
+
+.Allcards {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  position: absolute;
+
+}
+
+.Allcards .card {
+  width: 250px;
+  height: 300px;
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+  margin-bottom: 20px;
+  cursor: pointer;
+  transition: all 1s cubic-bezier(0.19, 1, 0.22, 1);
+
+}
+
+.Allcards .card:active {
+  scale: 0.92;
+
+}
+
+.Allcards .card h3 {
+  color: var(--Wcolor);
+  font-size: 25px;
+  font-family: A-bold;
+  position: absolute;
+  right: 5%;
+  bottom: 5%;
+
+}
+
+.Allcards .card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+}
+
+.All-fullcards {
+  width: 100%;
+  height: 100%;
+
+}
+
+.All-fullcards .fullpage {
+  width: 100%;
+  height: 100%;
+  display: none;
+  background-color: var(--pri);
+  position: absolute;
+  padding: 20px 50px;
+
+}
+
+.back-btn {
+  padding: 10px 20px;
+  border-radius: 10px;
+  -moz-columns: var(--Wcolor);
+  columns: var(--Wcolor);
+  background-color: var(--Rcolor);
+  border: none;
+  font-size: 20px;
+  font-family: A-bold;
+  position: absolute;
+  right: 4%;
+  transition: all ease 0.8s;
+  cursor: pointer;
+
+}
+
+.back-btn:active {
+  scale:0.92;
+
+}
+
+.fullpage h1 {
+  color: var(--Wcolor);
+  font-family: A-regular;
+  font-size: 50px;
+  margin-bottom: 30px;
+
+}
+
+.todo-fullpage .taskContainer {
+  width: 100%;
+  height: 80%;
+  border-radius: 10px;
+  display: flex;
+  gap: 30px;
+
+}
+
+.todo-fullpage .taskContainer .addtask {
+  width: 35%;
+  height: 100%;
+
+}
+
+.todo-fullpage .taskContainer .addtask form {
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  background-color: var(--sixth);
+  padding: 30px 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+
+}
+
+.todo-fullpage .taskContainer .addtask form input {
+  width: 100%;
+  text-align: center;
+  font-family: A-light;
+  padding: 10px 20px;
+  font-size: 25px;
+  border-radius: 10px;
+  outline: none;
+  border: none;
+  background-color: var(--fifth);
+  color: var(--sec);
+
+}
+
+.todo-fullpage .taskContainer .addtask form textarea {
+  width: 100%;
+  height: 60%;
+  font-family: A-light;
+  padding: 10px 20px;
+  font-size: 20px;
+  border-radius: 8px;
+  background-color: var(--fifth);
+  color: var(--sec);
+
+}
+
+.todo-fullpage .taskContainer .addtask form button {
+  width: 100%;
+  text-align: center;
+  font-family: A-bold;
+  padding: 10px 20px;
+  font-size: 20px;
+  border-radius: 8px;
+  background-color: rgb(145, 193, 51);
+  color: var(--sec);
+  border: none;
+  transition: all ease 0.8s;
+  cursor: pointer;
+
+}
+
+.todo-fullpage .taskContainer .addtask form button:active {
+  scale: 0.95;
+
+}
+
+.todo-fullpage .taskContainer .viewtask {
+  width: 65%;
+  height: 100%;
+  border-radius: 20px;
+  background-color: var(--sixth);
+  padding: 20px 20px;
+  overflow: auto;
+
+}
+
+.todo-fullpage .taskContainer .viewtask .tasks {
+  width: 100%;
+  padding: 10px 10px;
+  height: 60px;
+  background-color: var(--fifth);
+  color: var(--sec);
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+
+}
+
+.todo-fullpage .taskContainer .viewtask .tasks .dt {
+  width: 40%;
+  height: 100%;
+
+}
+
+.todo-fullpage .taskContainer .viewtask .tasks .dt summary {
+  font-family: A-regular;
+
+}
+
+.todo-fullpage .taskContainer .viewtask .tasks .dt p {
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 8px;
+  font-family: A-regular;
+  background-color: rgb(18, 150, 18);
+
+}
+
+.todo-fullpage .taskContainer .viewtask .tasks h5 {
+  font-family: A-bold;
+  font-size: 30px;
+
+}
+
+.todo-fullpage .taskContainer .viewtask .tasks button {
+  padding: 10px;
+  background-color: rgb(18, 150, 18);
+  border-radius: 10px;
+  border: none;
+  font-family: A-regular;
+  cursor: pointer;
+  transition: all ease 0.8s;
+
+}
+
+.todo-fullpage .taskContainer .viewtask .tasks button:active {
+  scale: 0.95;
+
+}
+
+.All-fullcards .planner-fullpage {
+  width: 100%;
+  height: 100%;
+
+}
+
+.planner-fullpage h1 {
+  font-family: A-bold;
+  font-size: 50px;
+
+}
+
+.dayplanner {
+  width: 100%;
+  height: 85%;
+  padding: 20px;
+  margin-top: 40px;
+  border-radius: 10px;
+  background-color: var(--forth);
+  overflow: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+
+}
+
+.planner-fullpage .planner-dateTime {
+  width: 49%;
+  overflow: hidden;
+  border-radius: 6px;
+  position: relative;
+  margin-bottom: 20px;
+  display: flex;
+
+}
+
+.planner-fullpage .planner-dateTime p {
+  font-size: 16px;
+  font-family: A-bold;
+  position: absolute;
+  left: 1%;
+  top: 6%;
+  color: var(--forth);
+
+}
+
+.planner-fullpage .planner-dateTime input {
+  width: 100%;
+  height: 100%;
+  background-color: var(--sec);
+  border: none;
+  outline: none;
+  padding: 20px 60px;
+  font-family: A-bold;
+  font-size: 25px;
+  color: var(--Wcolor);
+
+}
+
+.All-fullcards .motivation-fullpage {
+  position: relative;
+
+}
+
+.motivation-fullpage h1 {
+  font-family: A-bold;
+  font-size: 70px;
+
+}
+
+.motivation-fullpage .motivational-container {
+  width: 650px;
+  height: 350px;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50% , -50%);
+
+}
+
+.motivation-fullpage .motivational-container::after {
+  content: ' ';
+  width: 100%;
+  height: 100%;
+  scale: 1.115;
+  filter: blur(70px);
+  border-radius: 30px;
+  background-color: var(--tri);
+  position: absolute;
+  z-index: 8;
+
+}
+
+.motivational-container .motivation-wrapper img {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  right: 2%;
+  top: 1%;
+  opacity: 20%;
+
+}
+
+.motivation-fullpage .motivational-container .motivation-wrapper {
+  width: 100%;
+  position: absolute;
+  border-radius: 20px;
+  background-color: var(--sixth);
+  z-index: 10;
+  padding: 20px 20px;
+  border: 2px solid var(--fifth);
+
+}
+
+.motivational-container .motivation-wrapper .part-1 {
+  padding: 15px;
+  width: -moz-fit-content;
+  width: fit-content;
+  border-radius: 10px;
+  background-color: var(--tri);
+  color: var(--sec);
+  margin-bottom: 10px;
+
+}
+
+.motivational-container .motivation-wrapper .part-1 h4 {
+  font-family: A-bold;
+  font-size: 25px;
+
+}
+
+.motivational-container .motivation-wrapper .part-2 {
+  font-family: A-bold;
+  text-shadow: 0 0 2px black;
+  line-height: 40px;
+  font-size: 40px;
+  color: yellowgreen;
+  padding: 20px;
+
+}
+
+.motivational-container .motivation-wrapper .part-3 {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+}
+
+.motivational-container .motivation-wrapper .part-3 h4 {
+  padding: 15px;
+  width: -moz-fit-content;
+  width: fit-content;
+  border-radius: 10px;
+  background-color: var(--tri);
+  color: var(--sec);
+  font-family: A-bold;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+}
+
+.All-fullcards .pomodoro-fullpage {
+  position: relative;
+
+}
+
+.pomodoro-fullpage h1 {
+  font-size: 60px;
+
+}
+
+.pomodoro-fullpage .pomo-timer {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50% ,-50%);
+  text-align: center;
+
+}
+
+.pomo-timer h1 {
+  font-family: A-bold;
+  font-size: 120px;
+  color: var(--fifth);
+  text-shadow: 0px 0px 5px var(--Bcolor);
+
+}
+
+.pomo-timer button {
+  padding: 15px 30px;
+  background-color: green;
+  color: var(--Wcolor);
+  font-family: A-bold;
+  font-size: 20px;
+  border: none;
+  border-radius: 5px;
+  margin: 8px;
+  box-shadow: 4px 4px 5px var(--Bcolor);
+  transition: all ease 1s;
+
+}
+
+.pomo-timer button:active {
+  box-shadow: 0px 0px 0px var(--Bcolor);
+
+}
+
+.pomo-timer button {
+  cursor: pointer;
+
+}
+
+.goals-fullpage .container {
+  width: 100%;
+  height: 88%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+
+}
+
+.goals-fullpage .container .part-1 {
+  width: 40%;
+  height: 30%;
+  background-color: var(--forth);
+  border-radius: 20px;
+  padding: 20px 40px;
+  box-shadow: 0px 0px 30px rgb(62, 50, 50);
+
+}
+
+.goals-fullpage .container .part-2 {
+  width: 40%;
+  height: 65%;
+  background-color: var(--forth);
+  border-radius: 20px;
+  padding: 10px 30px;
+  box-shadow: 0px 0px 30px rgb(62, 50, 50);
+  overflow: auto;
+  overflow-x: hidden;
+
+}
+
+.goals-fullpage .container .part-1 form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+
+}
+
+.goals-fullpage .container .part-1 form input {
+  width: 100%;
+  font-family: A-bold;
+  text-align: center;
+  border: none;
+  outline: none;
+  font-size: 30px;
+  border-radius: 10px;
+  background-color: var(--fifth);
+  padding: 15px 30px;
+  color: white;
+
+}
+
+.goals-fullpage .container .part-1 form button {
+  font-family: A-bold;
+  text-align: center;
+  border: none;
+  font-size: 20px;
+  border-radius: 7px;
+  background-color: green;
+  padding: 15px 20px;
+  color: white;
+  transition: all ease 0.8s;
+  box-shadow: 3px 3px 6px black;
+
+}
+
+.goals-fullpage .container .part-1 form button:active {
+  scale: 0.90;
+
+}
+
+.goals-fullpage .container .part-2 .viewgoals {
+  width: 100%;
+  padding: 10px 10px;
+  background-color: green;
+  border-radius: 10px;
+  margin: 10px;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  color: white;
+
+}
+
+.goals-fullpage .container .part-2 .viewgoals input {
+  width: 10%;
+  height: 10%;
+
+}
+
+.goals-fullpage .container .part-2 .viewgoals h3 {
+  font-size: 20px;
+  font-family: A-bold;
+
+}

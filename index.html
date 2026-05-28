@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="shortcut icon" href="./assets/android-chrome-192x192.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="main-page">
+        <section class="Allcards">
+            <header>
+                <div class="header1">
+                    <h4 class="tarikh"> </h4>
+                    <h1> </h1>
+                    <h4>Nagpur (MH)</h4>
+                </div>
+                <div class="header2">
+                    <h2 class="temp">30°C</h2>
+                    <h2 class="condition">Rainy</h2>
+                    <h4 class="heatwave">precipitation: 35%</h4>
+                    <h4 class="humidity">Humidity 35%:</h4>
+                    <h4 class="wind">Wind: 10 km/h</h4>
+                </div>
+            </header>
+            <div class="card allCards" id="0">
+                <h3>TO do list</h3>
+                <img src="/assets/to do 2.jpg" alt="damage">
+            </div>
+
+            <div class="card allCards" id="1">
+                <h3>daily goals</h3> 
+                <img src="/assets/goal-2.png" alt="">
+            </div>
+
+            <div class="card allCards" id="2">
+                <h3>daily motivation</h3>
+                <img src="/assets/m5.png" alt="">
+             </div>
+
+            <div class="card allCards" id="3"> 
+                <h3>pomodoro</h3>
+                <img src="/assets/timer.jpg" alt="">
+            </div>
+            <div class="card allCards" id="4"> 
+                <h3>Daily Planner</h3>
+                <img src="/assets/3d-cube-illustration-vector.webp" alt="">
+            </div>
+           
+        </section>
+
+        <section class="All-fullcards">
+            <section class="fullpage todo-fullpage" id="0">
+                <button class="back-btn" id="0">Close</button>
+                <h1>Your To Do Task List</h1>
+                <div class="taskContainer">
+                    <div class="addtask">
+                        <form action="">
+                            <input type="text" placeholder="Enter the task">
+                            <textarea name="" id="task" placeholder="Enter task details"></textarea>
+                            <button>Add Task</button>
+                        </form>
+                    </div>
+                    <div class="viewtask"> 
+                        
+                    </div>
+                </div>
+            </section>
+
+            <section class="fullpage goals-fullpage" id="1">
+                <button class="back-btn" id="1">Close</button>
+                <h1>Daily Goals</h1>
+                <div class="container">
+                    <div class="part-1">
+                        <form action="">
+                            <input type="text" placeholder="Enter goals">
+                            <button type="submit">create goal</button>
+                        </form>
+                    </div>
+                    <div class="part-2">
+                       
+                    </div>
+                </div>
+            </section>
+
+            <section class="fullpage motivation-fullpage" id="2">
+                <button class="back-btn" id="2">Close</button>
+                <h1>Daily motivation</h1>
+                <div class="motivational-container">
+                    <div class="motivation-wrapper">
+                        <img src="assets/icons8-get-quote-50.png" alt="">
+                        <div class="part-1">
+                            <h4>Quate of the day</h4>
+                        </div>
+                        <div class="part-2">
+                            <p> </p>
+                        </div>
+                        <div class="part-3">
+                            <h4> </h4>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <section class="fullpage pomodoro-fullpage" id="3">
+                <button class="back-btn" id="3">Close</button>
+                <h1>Study with me!</h1>
+
+                <div class="pomo-timer">
+                    <h1>25:00</h1>
+                    <button class="start-timer">Start</button>
+                    <button class="pause-timer">Pause</button>
+                    <button class="reset-timer">Reset</button>
+                </div>
+            </section>
+
+            <section class="fullpage planner-fullpage" id="4">
+                <button class="back-btn" id="4">Close</button>
+                <h1>Plan your day to be more productive</h1>
+
+                <div class="dayplanner">
+
+                </div>
+                
+            </section>
+
+        </section>
+
+    </main>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
